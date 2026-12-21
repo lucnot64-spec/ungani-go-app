@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
 <title>Ungani GO onboarding prototype</title>
 <meta name="claude:search" content="Clickable prototype of the Ungani GO onboarding. A dark mobile app for finding dance festivals: splash, welcome, dance styles, account, about you, where you live, sharing, notifications and plan choice. Tap through the screens on a phone. Magenta borders, cyan and blue accents.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -15,8 +16,7 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;-webkit-text-size
 #phone{width:100%;max-width:430px;height:100%;margin:0 auto;position:relative;transform:none !important;flex:none}
 .screen > div,.screen > a > div{width:100% !important;height:100% !important;overflow-x:hidden !important;overflow-y:auto !important;padding-bottom:80px !important;border:0 !important;border-radius:0 !important}
 #frame{position:fixed;inset:0;border:2px solid #CB4CFA;border-radius:0;pointer-events:none;z-index:5;box-sizing:border-box}
-@media (display-mode: standalone){#frame{border-radius:44px}}
-@supports (-webkit-touch-callout:none){@media (display-mode: standalone){#frame{border-radius:44px}}}
+@media (display-mode: standalone){#frame{inset:max(env(safe-area-inset-top),24px) 6px max(env(safe-area-inset-bottom),24px) 6px;border-radius:40px}#navtoggle{top:calc(max(env(safe-area-inset-top),24px) + 12px);right:18px}}
 #navtoggle{position:fixed;top:calc(env(safe-area-inset-top,0px) + 10px);right:10px;width:32px;height:32px;z-index:12;border:1px solid #CB4CFA;border-radius:16px;background:rgba(0,0,0,0.7);color:#01F7F8;font-size:16px;line-height:1;padding:0;cursor:pointer}
 #nav{display:none}
 #nav.open{display:flex}
